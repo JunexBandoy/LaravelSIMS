@@ -61,6 +61,7 @@ class StudentController extends Controller
     public function show(student $student)
     {
         //
+        return redirect()->route('students.index');
     }
 
     /**
@@ -69,6 +70,7 @@ class StudentController extends Controller
     public function edit(student $student)
     {
         //
+        return redirect()->route('students.index');
     }
 
     /**
@@ -77,6 +79,22 @@ class StudentController extends Controller
     public function update(Request $request, student $student)
     {
         //
+        $validated = $request->validate([
+            'first_name'  => 'required|string|max:255',
+            'middle_name' => 'nullable|string|max:255',
+            'last_name'   => 'required|string|max:255',
+            'course'      => 'required|string|max:255',
+            'year_level'  => 'required|string|max:50',
+            'address'     => 'required|string|max:255',
+            'email'       => 'required|email|unique:stundent,email,' . $student->id,
+            'phone'       => 'required|string|max:20',
+        ]);
+
+        $student->update($validated);
+
+        return redirect()
+            ->route('students.index')
+            ->with('success', 'Student successfully updated!');
     }
 
     /**
@@ -85,5 +103,10 @@ class StudentController extends Controller
     public function destroy(student $student)
     {
         //
+        $student->delete();
+
+        return redirect()
+            ->route('students.index')
+            ->with('success', 'Student successfully deleted!');
     }
 }
