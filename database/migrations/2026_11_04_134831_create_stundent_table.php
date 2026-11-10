@@ -17,10 +17,10 @@ return new class extends Migration
             $table->string('middle_name')->nullable();
             $table->string('last_name');
             $table->string('course');
-            $table->year('year_level');
+            $table->string('year_level');
             $table->text('address');
             $table->string('email')->unique();
-            $table->integer('phone')->unasigned();
+            $table->string('phone', 20);
             $table->timestamps();
         });
     }
