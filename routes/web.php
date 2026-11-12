@@ -2,6 +2,8 @@
 
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\StudentController;
+use App\Http\Controllers\EnrollmentController;
+use App\Http\Controllers\SubjectController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -20,7 +22,9 @@ Route::middleware('auth')->group(function () {
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 
     
-      Route::resource('students', StudentController::class);
+      Route::resource('students', StudentController::class);   
+      Route::resource('subjects', SubjectController::class);
+      Route::resource('enrollments', EnrollmentController::class);
 });
 
 require __DIR__.'/auth.php';
