@@ -15,9 +15,7 @@
     {{-- Menu --}}
     <div class="flex-1 px-4 py-6">
 
-        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 px-3 mb-4">
-            Menu
-        </p>
+
 
         <div class="space-y-2">
 
@@ -36,6 +34,10 @@
                 Dashboard
             </a>
 
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 px-3 py-3 mb-4">
+                Academic Management
+            </p>
+
             {{-- Students --}}
             <a href="{{ route('students.index') }}"
                 class="flex items-center gap-3 px-3 py-3 rounded-lg text-sm font-medium transition
@@ -50,7 +52,7 @@
             </a>
 
             {{-- Subjects --}}
-            <a href="{{ Route::has('subjects.index') ? route('subjects.index') : '#' }}"
+            <a href="{{ route('subjects.index') }}"
                 class="flex items-center gap-3 px-3 py-3 rounded-lg text-sm font-medium transition
                {{ request()->routeIs('subjects.*') ? 'bg-indigo-600 text-white' : 'hover:bg-slate-800 hover:text-white' }}">
 
@@ -60,6 +62,19 @@
                 </svg>
 
                 Subjects
+            </a>
+
+            <a href="{{ route('enrollments.index') }}"
+                class="flex items-center gap-3 px-3 py-3 rounded-lg text-sm font-medium transition
+    {{ request()->routeIs('enrollments.*') ? 'bg-indigo-600 text-white' : 'hover:bg-slate-800 hover:text-white' }}">
+
+                {{-- Enrollment Icon --}}
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+                        d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 12l2 2 4-4" />
+                </svg>
+
+                Enrollment
             </a>
 
         </div>

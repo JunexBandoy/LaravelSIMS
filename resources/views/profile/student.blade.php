@@ -35,7 +35,7 @@
             </div>
 
             <!-- Search and Filters -->
-            <div class="flex flex-col sm:flex-row gap-3">
+            {{-- <div class="flex flex-col sm:flex-row gap-3">
                 <input type="text" placeholder="Search student..."
                     class="w-full sm:max-w-sm px-4 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-indigo-500 outline-none" />
 
@@ -53,7 +53,7 @@
                     <option>3rd Year</option>
                     <option>4th Year</option>
                 </select>
-            </div>
+            </div> --}}
 
             <!-- Table -->
             <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
@@ -295,75 +295,6 @@
     </div>
 
     <script>
-        // // Get HTML elements
-        // const addStudentBtn = document.getElementById('addStudentBtn');
-        // const studentModal = document.getElementById('studentModal');
-
-        // const closeModalBtn = document.getElementById('closeModalBtn');
-        // const cancelModalBtn = document.getElementById('cancelModalBtn');
-
-
-        // // OPEN MODAL
-        // addStudentBtn.addEventListener('click', function() {
-
-        //     studentModal.classList.remove('hidden');
-        //     studentModal.classList.add('flex');
-
-        // });
-
-        // // EDIT BUTTON - OPEN MODAL
-        // const editButtons = document.querySelectorAll('.editStudentBtn');
-
-        // editButtons.forEach(function(button) {
-
-        //     button.addEventListener('click', function() {
-
-        //         // Change modal title
-        //         document.getElementById('modalTitle').textContent = 'Edit Student';
-
-        //         // Show modal
-        //         studentModal.classList.remove('hidden');
-        //         studentModal.classList.add('flex');
-
-        //     });
-
-        // });
-
-
-
-        // // CLOSE MODAL
-        // closeModalBtn.addEventListener('click', function() {
-
-        //     studentModal.classList.add('hidden');
-        //     studentModal.classList.remove('flex');
-
-        // });
-
-        // function confirmDelete(id) {
-        //     document.getElementById('deleteForm').action =
-        //         `/students/${id}`;
-
-        //     const modal = document.getElementById('deleteModal');
-
-        //     modal.classList.remove('hidden');
-        //     modal.classList.add('flex');
-        // }
-
-        // function closeDeleteModal() {
-        //     const modal = document.getElementById('deleteModal');
-
-        //     modal.classList.add('hidden');
-        //     modal.classList.remove('flex');
-        // }
-
-
-        // // CANCEL BUTTON
-        // cancelModalBtn.addEventListener('click', function() {
-
-        //     studentModal.classList.add('hidden');
-        //     studentModal.classList.remove('flex');
-
-        // });
 
 
         const addStudentBtn = document.getElementById('addStudentBtn');
