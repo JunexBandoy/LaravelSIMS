@@ -7,9 +7,7 @@ use App\Models\Student;
 
 class StudentAPIController extends Controller
 {
-    /**
-     * Display a listing of the resource.
-     */
+   
     public function index()
     {
         //
