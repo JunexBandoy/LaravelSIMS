@@ -42,7 +42,7 @@
 
                 {{-- Left Navbar --}}
 
-                @include('partials.navbar')
+                @include('profile.partials.navbar')
 
 
                 {{-- Right Main Content --}}
