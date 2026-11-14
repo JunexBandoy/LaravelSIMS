@@ -8,10 +8,12 @@ use App\Http\Controllers\Auth\APIAuthController;
 
 // Public routes
 Route::post('/login', [APIAuthController::class, 'login']);
-Route::apiResource('list', StudentAPIController::class);
+
 
 // Protected routes
 Route::middleware('auth:sanctum')->group(function () {
+
+    Route::apiResource('list', StudentAPIController::class);
 
     // Logout
     Route::post('/logout', [APIAuthController::class, 'logout']);
@@ -22,6 +24,6 @@ Route::middleware('auth:sanctum')->group(function () {
     });
 
     // Student API
-    
+
 
 });
